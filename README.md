@@ -68,7 +68,16 @@ Ecommerce-Dashboard/
 ├── README.md
 └── requirements.txt
 ```
+## 📸 Dashboard Preview
 
+### 1. Sales Performance Overview
+![Overview Dashboard](screenshots/overview.png)
+
+### 2. Products & Customers Analysis
+![Products and Customers](screenshots/products-customers.png)
+
+### 3. Sales Behavior Analysis
+![Sales Behavior](screenshots/sales-behaviour.png)
 ## ⚙️ Installation & Setup
 
 ### 1. Clone the repository
